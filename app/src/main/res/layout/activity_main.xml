@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Live preview -->
+    <com.example.ledbanner.LedBannerView
+        android:id="@+id/preview"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:layout_margin="12dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="16dp">
+
+            <EditText
+                android:id="@+id/textInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_text"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapCharacters"
+                android:maxLines="3"
+                android:textColor="@color/on_surface"
+                android:textColorHint="@color/on_surface_dim"
+                android:textSize="20sp" />
+
+            <!-- Speed -->
+            <TextView
+                android:id="@+id/speedLabel"
+                style="@style/SectionLabel" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/speedDown"
+                    style="@style/StepButton"
+                    android:contentDescription="@string/slower"
+                    android:text="−" />
+
+                <SeekBar
+                    android:id="@+id/speedSeek"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <Button
+                    android:id="@+id/speedUp"
+                    style="@style/StepButton"
+                    android:contentDescription="@string/faster"
+                    android:text="+" />
+            </LinearLayout>
+
+            <!-- Text size -->
+            <TextView
+                android:id="@+id/sizeLabel"
+                style="@style/SectionLabel" />
+
+            <SeekBar
+                android:id="@+id/sizeSeek"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Colours -->
+            <TextView
+                style="@style/SectionLabel"
+                android:text="@string/text_color" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/textColors"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <TextView
+                style="@style/SectionLabel"
+                android:text="@string/background_color" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/bgColors"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <!-- Direction -->
+            <TextView
+                style="@style/SectionLabel"
+                android:text="@string/direction" />
+
+            <RadioGroup
+                android:id="@+id/directionGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/dirLeft"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/dir_left"
+                    android:textColor="@color/on_surface" />
+
+                <RadioButton
+                    android:id="@+id/dirRight"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/dir_right"
+                    android:textColor="@color/on_surface" />
+            </RadioGroup>
+
+            <!-- Style -->
+            <Switch
+                android:id="@+id/ledSwitch"
+                style="@style/OptionSwitch"
+                android:text="@string/led_style" />
+
+            <TextView
+                android:id="@+id/rowsLabel"
+                style="@style/SectionLabel" />
+
+            <SeekBar
+                android:id="@+id/rowsSeek"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <Switch
+                android:id="@+id/blinkSwitch"
+                style="@style/OptionSwitch"
+                android:text="@string/blink" />
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_margin="12dp"
+        android:backgroundTint="@color/accent"
+        android:text="@string/start"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+</LinearLayout>

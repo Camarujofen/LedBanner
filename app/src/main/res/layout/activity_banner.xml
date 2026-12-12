@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <com.example.ledbanner.LedBannerView
+        android:id="@+id/banner"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Controls shown when the banner is tapped -->
+    <LinearLayout
+        android:id="@+id/controls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#CC111111"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/closeButton"
+            style="@style/StepButton"
+            android:contentDescription="@string/close"
+            android:text="✕" />
+
+        <Button
+            android:id="@+id/pauseButton"
+            style="@style/StepButton"
+            android:contentDescription="@string/pause"
+            android:text="⏸" />
+
+        <Button
+            android:id="@+id/reverseButton"
+            style="@style/StepButton"
+            android:contentDescription="@string/reverse"
+            android:text="⇄" />
+
+        <TextView
+            android:id="@+id/speedLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:minWidth="92dp"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/speedDown"
+            style="@style/StepButton"
+            android:contentDescription="@string/slower"
+            android:text="−" />
+
+        <SeekBar
+            android:id="@+id/speedSeek"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/speedUp"
+            style="@style/StepButton"
+            android:contentDescription="@string/faster"
+            android:text="+" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">LED Banner</string>
+    <string name="hint_text">Type your message</string>
+    <string name="speed_label">Speed: %1$d</string>
+    <string name="speed_stopped">Speed: stopped</string>
+    <string name="size_label">Text size: %1$d%%</string>
+    <string name="rows_label">LED dot size: %1$d rows</string>
+    <string name="text_color">Text color</string>
+    <string name="background_color">Background color</string>
+    <string name="direction">Scroll direction</string>
+    <string name="dir_left">← Right to left</string>
+    <string name="dir_right">Left to right →</string>
+    <string name="led_style">LED dot-matrix style</string>
+    <string name="blink">Blink</string>
+    <string name="start">▶  SHOW BANNER</string>
+    <string name="slower">Slower</string>
+    <string name="faster">Faster</string>
+    <string name="close">Close</string>
+    <string name="pause">Pause or resume</string>
+    <string name="reverse">Reverse direction</string>
+    <string name="rainbow">Rainbow</string>
+    <string name="tap_hint">Tap for controls · Volume keys change speed</string>
+</resources>
